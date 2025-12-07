@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Vitor Gabriel
+# 👨‍💻 Vitor Gabriel
 
 **`Engenheiro de Software`**
 
